@@ -11,6 +11,8 @@ cd mygame
 make run
 ```
 
+Don't forget to remove the the `.git` folder afterwards.
+
 The project name will automatically match the folder name (`mygame` in this example).
 
 ## Getting Started
